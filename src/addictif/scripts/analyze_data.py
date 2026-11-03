@@ -5,7 +5,7 @@ import os
 import numpy as np
 import argparse
 from addictif.common.utils import mpi_root, mpi_print, axis2index, index2axis, Params, mpi_max, mpi_min, helpers, read_field
-from addictif.common.fenicstools.Probes import Probes, GradProbes
+from femtools.probes import Probes, GradProbes
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Analyze steady ADR")

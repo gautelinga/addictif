@@ -23,11 +23,11 @@ setup(name = "addictif",
           "h5py",
           "matplotlib",
           "mpi4py",
-          "numpy"
+          "numpy",
+          "femtools @ git+https://github.com/gautelinga/femtools@7392017d4b9f7e74034e8e9aee89e5f164fb51eb"
       ],
       entry_points = {"console_scripts": ["addictif=addictif.run_addictif:main"]},
       include_package_data=True,
       package_data={"addictif.chemistry": ["**/sols/*.dat"],
-                    "addictif.common.fenicstools": ["cpp/*.cpp", "cpp/*.h"],
                     "addictif.common": ["helper_code.cpp"]},
     )
