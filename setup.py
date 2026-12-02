@@ -24,7 +24,7 @@ setup(name = "addictif",
           "matplotlib",
           "mpi4py",
           "numpy",
-          "femtools @ git+https://github.com/gautelinga/femtools@7392017d4b9f7e74034e8e9aee89e5f164fb51eb"
+          "feluga @ git+https://github.com/gautelinga/feluga@8aa0fbb74a737edc54df32ce84849060d0f24e92"
       ],
       entry_points = {"console_scripts": ["addictif=addictif.run_addictif:main"]},
       include_package_data=True,
